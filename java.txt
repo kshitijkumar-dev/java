@@ -1,0 +1,256 @@
+class Book {
+    int bookId;
+    String bookName;
+
+    void display() {
+        System.out.println("Book ID: " + bookId);
+        System.out.println("Book Name: " + bookName);
+    }
+
+    public static void main(String[] args) {
+        Book b = new Book();
+
+        b.bookId = 101;
+        b.bookName = "Java Programming";
+
+        b.display();
+    }
+}
+
+
+
+
+
+class Calculator {
+
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    int add(int a, int b, int c) {
+        return a + b + c;
+    }
+
+    public static void main(String[] args) {
+        Calculator c = new Calculator();
+
+        System.out.println("Sum of 2 numbers: " + c.add(10, 20));
+        System.out.println("Sum of 3 numbers: " + c.add(10, 20, 30));
+    }
+}
+
+
+
+
+class Student {
+    int id;
+    String name;
+
+    Student() {
+        id = 0;
+        name = "Default Student";
+    }
+
+    Student(int i, String n) {
+        id = i;
+        name = n;
+    }
+
+    void display() {
+        System.out.println("ID: " + id);
+        System.out.println("Name: " + name);
+    }
+
+    public static void main(String[] args) {
+
+        Student s1 = new Student();
+        Student s2 = new Student(101, "Kshitij");
+
+        s1.display();
+        s2.display();
+    }
+}
+
+
+
+
+class Vehicle {
+    String brand = "Toyota";
+}
+
+class Car extends Vehicle {
+    String model = "Fortuner";
+
+    void display() {
+        System.out.println("Brand: " + brand);
+        System.out.println("Model: " + model);
+    }
+
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.display();
+    }
+}
+
+
+
+
+class Staff {
+    void duty() {
+        System.out.println("Staff performs duties.");
+    }
+}
+
+class Doctor extends Staff {
+    void duty() {
+        System.out.println("Doctor treats patients.");
+    }
+}
+
+class Nurse extends Staff {
+    void duty() {
+        System.out.println("Nurse cares for patients.");
+    }
+
+    public static void main(String[] args) {
+
+        Doctor d = new Doctor();
+        Nurse n = new Nurse();
+
+        d.duty();
+        n.duty();
+    }
+}
+
+
+
+
+class BankAccount {
+    int accNo;
+    String customerName;
+    double balance;
+
+    void display() {
+        System.out.println("Account Number: " + accNo);
+        System.out.println("Customer Name: " + customerName);
+        System.out.println("Balance: " + balance);
+    }
+
+    public static void main(String[] args) {
+
+        BankAccount b = new BankAccount();
+
+        b.accNo = 12345;
+        b.customerName = "Kshitij";
+        b.balance = 50000;
+
+        b.display();
+    }
+}
+
+
+
+
+class Shopping {
+
+    int totalPrice(int p1) {
+        return p1;
+    }
+
+    int totalPrice(int p1, int p2) {
+        return p1 + p2;
+    }
+
+    public static void main(String[] args) {
+
+        Shopping s = new Shopping();
+
+        System.out.println("One Product Price: " + s.totalPrice(500));
+        System.out.println("Two Products Price: " + s.totalPrice(500, 700));
+    }
+}
+
+
+
+
+class Teacher {
+    int teacherId;
+    String teacherName;
+
+    Teacher(int id, String name) {
+        teacherId = id;
+        teacherName = name;
+    }
+
+    void display() {
+        System.out.println("Teacher ID: " + teacherId);
+        System.out.println("Teacher Name: " + teacherName);
+    }
+
+    public static void main(String[] args) {
+
+        Teacher t = new Teacher(1, "Rahul");
+
+        t.display();
+    }
+}
+
+
+
+
+class Employee {
+    int empId = 101;
+    String empName = "Ramesh";
+}
+
+class Manager extends Employee {
+    String department = "IT";
+
+    void display() {
+        System.out.println("Employee ID: " + empId);
+        System.out.println("Employee Name: " + empName);
+        System.out.println("Department: " + department);
+    }
+
+    public static void main(String[] args) {
+
+        Manager m = new Manager();
+
+        m.display();
+    }
+}
+
+
+
+
+class Delivery {
+    void message() {
+        System.out.println("Your order is on the way.");
+    }
+}
+
+class NormalDelivery extends Delivery {
+    void message() {
+        System.out.println("Normal Delivery: Arrives in 3 days.");
+    }
+}
+
+class FastDelivery extends Delivery {
+    void message() {
+        System.out.println("Fast Delivery: Arrives today.");
+    }
+
+    public static void main(String[] args) {
+
+        NormalDelivery n = new NormalDelivery();
+        FastDelivery f = new FastDelivery();
+
+        n.message();
+        f.message();
+    }
+}
+
+
+
+
+
